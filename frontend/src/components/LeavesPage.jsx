@@ -10,6 +10,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import Navigation from './Navigation';
 import { toast } from 'sonner';
 import { FileText, CheckCircle, XCircle } from 'lucide-react';
+import { formatErrorMessage } from '../lib/errorHandler';
 
 const LeavesPage = () => {
   const { user, token, API } = useContext(AuthContext);
