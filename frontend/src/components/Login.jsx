@@ -23,7 +23,7 @@ const Login = () => {
       login(response.data.access_token, response.data.user);
       toast.success('Login successful!');
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Login failed');
+      toast.error(formatErrorMessage(error));
     } finally {
       setLoading(false);
     }
