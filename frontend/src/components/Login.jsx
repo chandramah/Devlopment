@@ -6,6 +6,7 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Label } from './ui/label';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/card';
+import { formatErrorMessage } from '../lib/errorHandler';
 
 const Login = () => {
   const { login, API } = useContext(AuthContext);
