@@ -30,14 +30,14 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center px-4" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
-      <Card className="w-full max-w-md shadow-2xl" data-testid="login-card">
+    <div className="min-h-screen flex items-center justify-center px-4 animate-fade-in" style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)' }}>
+      <Card className="w-full max-w-md shadow-2xl animate-scale-in card-hover" data-testid="login-card">
         <CardHeader className="space-y-1 text-center">
-          <CardTitle className="text-3xl font-bold" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Employee Portal</CardTitle>
-          <CardDescription>Sign in to access your dashboard</CardDescription>
+          <CardTitle className="text-3xl font-bold animate-fade-in" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>Employee Portal</CardTitle>
+          <CardDescription className="animate-fade-in">Sign in to access your dashboard</CardDescription>
         </CardHeader>
         <CardContent>
-          <form onSubmit={handleLogin} className="space-y-4">
+          <form onSubmit={handleLogin} className="space-y-4 animate-fade-in-up">
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
               <Input
