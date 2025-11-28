@@ -67,7 +67,7 @@ const LeavesPage = () => {
       setFormData({ start_date: '', end_date: '', reason: '' });
       fetchLeaves();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Failed to request leave');
+      toast.error(formatErrorMessage(error));
     }
   };
 
@@ -79,7 +79,7 @@ const LeavesPage = () => {
       toast.success(`Leave ${status}!`);
       fetchLeaves();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Failed to update leave status');
+      toast.error(formatErrorMessage(error));
     }
   };
 
