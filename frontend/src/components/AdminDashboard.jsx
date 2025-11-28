@@ -28,49 +28,49 @@ const AdminDashboard = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
       <Navigation />
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        <div className="mb-8">
+      <div className="max-w-7xl mx-auto px-4 py-8 page-transition">
+        <div className="mb-8 animate-fade-in">
           <h1 className="text-4xl font-bold mb-2" style={{ fontFamily: 'Space Grotesk, sans-serif' }} data-testid="admin-dashboard-title">Admin Dashboard</h1>
           <p className="text-slate-600">Welcome back, {user?.full_name}</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-          <Card data-testid="stat-card-employees">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8 stagger-animation">
+          <Card className="stat-card card-hover" data-testid="stat-card-employees">
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-sm font-medium text-slate-600">Total Employees</CardTitle>
-              <Users className="h-5 w-5 text-blue-600" />
+              <Users className="h-5 w-5 text-blue-600 icon-bounce" />
             </CardHeader>
             <CardContent>
               <div className="text-3xl font-bold">{stats?.total_employees || 0}</div>
             </CardContent>
           </Card>
 
-          <Card data-testid="stat-card-departments">
+          <Card className="stat-card card-hover" data-testid="stat-card-departments">
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-sm font-medium text-slate-600">Departments</CardTitle>
-              <Building2 className="h-5 w-5 text-green-600" />
+              <Building2 className="h-5 w-5 text-green-600 icon-bounce" />
             </CardHeader>
             <CardContent>
               <div className="text-3xl font-bold">{stats?.total_departments || 0}</div>
             </CardContent>
           </Card>
 
-          <Card data-testid="stat-card-attendance">
+          <Card className="stat-card card-hover" data-testid="stat-card-attendance">
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-sm font-medium text-slate-600">Today's Attendance</CardTitle>
-              <Calendar className="h-5 w-5 text-purple-600" />
+              <Calendar className="h-5 w-5 text-purple-600 icon-bounce" />
             </CardHeader>
             <CardContent>
               <div className="text-3xl font-bold">{stats?.today_attendance || 0}</div>
             </CardContent>
           </Card>
 
-          <Card data-testid="stat-card-leaves">
+          <Card className="stat-card card-hover" data-testid="stat-card-leaves">
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-sm font-medium text-slate-600">Pending Leaves</CardTitle>
-              <FileText className="h-5 w-5 text-orange-600" />
+              <FileText className="h-5 w-5 text-orange-600 icon-bounce" />
             </CardHeader>
             <CardContent>
               <div className="text-3xl font-bold">{stats?.pending_leaves || 0}</div>
