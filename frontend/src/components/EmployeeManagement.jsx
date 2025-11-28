@@ -66,7 +66,7 @@ const EmployeeManagement = () => {
       resetForm();
       fetchEmployees();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Failed to add employee');
+      toast.error(formatErrorMessage(error));
     }
   };
 
