@@ -88,7 +88,7 @@ const EmployeeManagement = () => {
       resetForm();
       fetchEmployees();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Failed to update employee');
+      toast.error(formatErrorMessage(error));
     }
   };
 
