@@ -10,6 +10,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import Navigation from './Navigation';
 import { toast } from 'sonner';
 import { Building2, Trash2 } from 'lucide-react';
+import { formatErrorMessage } from '../lib/errorHandler';
 
 const DepartmentsPage = () => {
   const { token, API } = useContext(AuthContext);
