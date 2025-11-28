@@ -239,13 +239,13 @@ const EmployeeManagement = () => {
                 </thead>
                 <tbody>
                   {employees.map((employee) => (
-                    <tr key={employee.id} className="border-b hover:bg-slate-50">
+                    <tr key={employee.id} className="border-b">
                       <td className="p-3">{employee.full_name}</td>
                       <td className="p-3">{employee.email}</td>
                       <td className="p-3 capitalize">{employee.role}</td>
                       <td className="p-3">{employee.position || '-'}</td>
                       <td className="p-3">
-                        <span className={`text-xs px-2 py-1 rounded ${employee.is_active ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
+                        <span className={`badge text-xs px-2 py-1 rounded ${employee.is_active ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
                           {employee.is_active ? 'Active' : 'Inactive'}
                         </span>
                       </td>
