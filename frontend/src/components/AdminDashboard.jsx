@@ -78,42 +78,42 @@ const AdminDashboard = () => {
           </Card>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <Card>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-fade-in-up">
+          <Card className="card-hover">
             <CardHeader>
               <CardTitle>Quick Actions</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
-              <Button onClick={() => navigate('/employees')} className="w-full justify-start" variant="outline" data-testid="nav-employees-btn">
+              <Button onClick={() => navigate('/employees')} className="w-full justify-start glow" variant="outline" data-testid="nav-employees-btn">
                 <Users className="mr-2 h-4 w-4" />
                 Manage Employees
               </Button>
-              <Button onClick={() => navigate('/departments')} className="w-full justify-start" variant="outline" data-testid="nav-departments-btn">
+              <Button onClick={() => navigate('/departments')} className="w-full justify-start glow" variant="outline" data-testid="nav-departments-btn">
                 <Building2 className="mr-2 h-4 w-4" />
                 Manage Departments
               </Button>
-              <Button onClick={() => navigate('/attendance')} className="w-full justify-start" variant="outline" data-testid="nav-attendance-btn">
+              <Button onClick={() => navigate('/attendance')} className="w-full justify-start glow" variant="outline" data-testid="nav-attendance-btn">
                 <Calendar className="mr-2 h-4 w-4" />
                 View Attendance
               </Button>
-              <Button onClick={() => navigate('/leaves')} className="w-full justify-start" variant="outline" data-testid="nav-leaves-btn">
+              <Button onClick={() => navigate('/leaves')} className="w-full justify-start glow" variant="outline" data-testid="nav-leaves-btn">
                 <FileText className="mr-2 h-4 w-4" />
                 Manage Leaves
               </Button>
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="card-hover">
             <CardHeader>
               <CardTitle>System Overview</CardTitle>
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
-                <div className="flex justify-between items-center">
+                <div className="flex justify-between items-center animate-slide-in-right">
                   <span className="text-slate-600">Active Users</span>
                   <span className="font-semibold">{stats?.total_employees || 0}</span>
                 </div>
-                <div className="flex justify-between items-center">
+                <div className="flex justify-between items-center animate-slide-in-right">
                   <span className="text-slate-600">Attendance Rate</span>
                   <span className="font-semibold">
                     {stats?.total_employees > 0
@@ -121,7 +121,7 @@ const AdminDashboard = () => {
                       : 0}%
                   </span>
                 </div>
-                <div className="flex justify-between items-center">
+                <div className="flex justify-between items-center animate-slide-in-right">
                   <span className="text-slate-600">Pending Actions</span>
                   <span className="font-semibold">{stats?.pending_leaves || 0}</span>
                 </div>
