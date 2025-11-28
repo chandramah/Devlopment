@@ -10,6 +10,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, Di
 import Navigation from './Navigation';
 import { toast } from 'sonner';
 import { Pencil, Trash2, UserPlus } from 'lucide-react';
+import { formatErrorMessage } from '../lib/errorHandler';
 
 const EmployeeManagement = () => {
   const { token, API } = useContext(AuthContext);
