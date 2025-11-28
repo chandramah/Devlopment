@@ -64,7 +64,7 @@ const Login = () => {
             </div>
             <Button
               type="submit"
-              className="w-full"
+              className="w-full glow"
               disabled={loading}
               data-testid="login-submit-button"
               style={{ background: '#667eea' }}
@@ -72,7 +72,7 @@ const Login = () => {
               {loading ? 'Signing in...' : 'Sign In'}
             </Button>
           </form>
-          <div className="mt-6 p-4 bg-slate-50 rounded-lg text-xs">
+          <div className="mt-6 p-4 bg-slate-50 rounded-lg text-xs animate-fade-in-up">
             <p className="font-semibold mb-2">Demo Credentials:</p>
             <p>Admin: admin@company.com / admin123</p>
             <p>HR: hr@company.com / hr123</p>
