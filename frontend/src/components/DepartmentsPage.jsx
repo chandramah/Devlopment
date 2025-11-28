@@ -47,7 +47,7 @@ const DepartmentsPage = () => {
       setFormData({ name: '', description: '' });
       fetchDepartments();
     } catch (error) {
-      toast.error(error.response?.data?.detail || 'Failed to add department');
+      toast.error(formatErrorMessage(error));
     }
   };
 
@@ -60,7 +60,7 @@ const DepartmentsPage = () => {
         toast.success('Department deleted successfully!');
         fetchDepartments();
       } catch (error) {
-        toast.error(error.response?.data?.detail || 'Failed to delete department');
+        toast.error(formatErrorMessage(error));
       }
     }
   };
