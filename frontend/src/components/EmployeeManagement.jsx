@@ -220,7 +220,7 @@ const EmployeeManagement = () => {
           </Dialog>
         </div>
 
-        <Card>
+        <Card className="card-hover animate-fade-in-up">
           <CardHeader>
             <CardTitle>All Employees</CardTitle>
           </CardHeader>
