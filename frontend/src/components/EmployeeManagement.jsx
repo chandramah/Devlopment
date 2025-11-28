@@ -101,7 +101,7 @@ const EmployeeManagement = () => {
         toast.success('Employee deleted successfully!');
         fetchEmployees();
       } catch (error) {
-        toast.error(error.response?.data?.detail || 'Failed to delete employee');
+        toast.error(formatErrorMessage(error));
       }
     }
   };
