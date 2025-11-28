@@ -132,19 +132,19 @@ const EmployeeManagement = () => {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
       <Navigation />
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        <div className="flex justify-between items-center mb-8">
+      <div className="max-w-7xl mx-auto px-4 py-8 page-transition">
+        <div className="flex justify-between items-center mb-8 animate-fade-in">
           <h1 className="text-4xl font-bold" style={{ fontFamily: 'Space Grotesk, sans-serif' }} data-testid="employee-management-title">Employee Management</h1>
           <Dialog open={showAddModal} onOpenChange={setShowAddModal}>
             <DialogTrigger asChild>
-              <Button data-testid="add-employee-button">
+              <Button className="glow" data-testid="add-employee-button">
                 <UserPlus className="mr-2 h-4 w-4" />
                 Add Employee
               </Button>
             </DialogTrigger>
-            <DialogContent className="max-w-md">
+            <DialogContent className="max-w-md animate-scale-in">
               <DialogHeader>
                 <DialogTitle>Add New Employee</DialogTitle>
                 <DialogDescription>Fill in the details to add a new employee</DialogDescription>
