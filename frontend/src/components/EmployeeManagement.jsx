@@ -257,7 +257,7 @@ const EmployeeManagement = () => {
                                 <Pencil className="h-4 w-4" />
                               </Button>
                             </DialogTrigger>
-                            <DialogContent className="max-w-md">
+                            <DialogContent className="max-w-md animate-scale-in">
                               <DialogHeader>
                                 <DialogTitle>Edit Employee</DialogTitle>
                               </DialogHeader>
